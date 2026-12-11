@@ -1,0 +1,5 @@
+config/config.php
+storage/
+*.sqlite
+*.sqlite-*
+secrets.env
